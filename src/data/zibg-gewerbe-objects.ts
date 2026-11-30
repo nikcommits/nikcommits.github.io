@@ -1,6 +1,6 @@
 // src/data/zibg-gewerbe-objects.ts
-// Automatisch aktualisiert am 23.11.2026 (KW 47) via GitHub Actions Scraper
-// Enthält 23 Gewerbeobjekte in Krefeld bis 750 € warm
+// Automatisch aktualisiert am 30.11.2026 (KW 48) via GitHub Actions Scraper
+// Enthält 24 Gewerbeobjekte in Krefeld bis 750 € warm
 
 export interface ZibgGewerbeObject {
   id: string;
@@ -28,6 +28,20 @@ export interface GewerbeStateItem {
 
 export const ZIBG_GEWERBE_LISTE: ZibgGewerbeObject[] = [
   {
+    "id": "3569300836",
+    "category": "Ladenlokal (EG)",
+    "price": "400 €",
+    "title": "Ladenlokal zum Mieten",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/ladenlokal-zum-mieten/3569300836-277-1981",
+    "location": "47798 Krefeld (0.8 km)",
+    "area": "k.A.",
+    "description": "✨ Attraktives Ladenlokal ab Januar 2027 zu vermieten! ✨\n\nSchweren Herzens muss ich mein schönes Ladenlokal aus privaten Gründen aufgeben und suche daher einen passenden Nachmieter....",
+    "phone": null,
+    "phoneFormatted": null,
+    "isNew": true,
+    "firstSeen": "KW 48 (30.11.2026)"
+  },
+  {
     "id": "3580181552",
     "category": "Ladenlokal (EG)",
     "price": "650 €",
@@ -38,7 +52,7 @@ export const ZIBG_GEWERBE_LISTE: ZibgGewerbeObject[] = [
     "description": "",
     "phone": "01777777777",
     "phoneFormatted": "0177 777 7777",
-    "isNew": true,
+    "isNew": false,
     "firstSeen": "KW 47 (23.11.2026)"
   },
   {
